@@ -1,0 +1,142 @@
+{
+  "per_type": [
+    {
+      "type": "EMAIL",
+      "tp": 26,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "accuracy": 1.0
+    },
+    {
+      "type": "PHONE",
+      "tp": 19,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "accuracy": 1.0
+    },
+    {
+      "type": "ID",
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "accuracy": 1.0
+    },
+    {
+      "type": "DIN",
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "accuracy": 1.0
+    },
+    {
+      "type": "PERSON",
+      "tp": 41,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "accuracy": 1.0
+    },
+    {
+      "type": "ORG",
+      "tp": 38,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "accuracy": 1.0
+    },
+    {
+      "type": "ADDRESS",
+      "tp": 1,
+      "fp": 14,
+      "fn": 13,
+      "precision": 0.06666666666666667,
+      "recall": 0.07142857142857142,
+      "f1": 0.0689655172413793,
+      "accuracy": 0.03571428571428571
+    }
+  ],
+  "overall": {
+    "tp": 137,
+    "fp": 14,
+    "fn": 13,
+    "precision": 0.9072847682119205,
+    "recall": 0.9133333333333333,
+    "f1": 0.9102990033222591,
+    "accuracy": 0.8353658536585366
+  },
+  "detail": {
+    "EMAIL": {
+      "false_positives": [],
+      "false_negatives": []
+    },
+    "PHONE": {
+      "false_positives": [],
+      "false_negatives": []
+    },
+    "ID": {
+      "false_positives": [],
+      "false_negatives": []
+    },
+    "DIN": {
+      "false_positives": [],
+      "false_negatives": []
+    },
+    "PERSON": {
+      "false_positives": [],
+      "false_negatives": []
+    },
+    "ORG": {
+      "false_positives": [],
+      "false_negatives": []
+    },
+    "ADDRESS": {
+      "false_positives": [
+        "A29, Abhimanshree Society, Pashan Road, Pune \u00e2\u20ac\u201c 411 008, Maharashtra, India",
+        "S. no. 245/ 104, Pushpakamal, Deccan Gymkhana Society, lane no. 3 Prabhat Road, opposite PYC basketball court, Deccan Gymkhana, Pune \u00e2\u20ac\u201c 411 004 Maharashtra, India",
+        "401, 401(A), 401(B) & 402, 402(A), 402(B), 4 th Floor Signature Building, Bhandarkar road Shivaji Nagar, Pune \u00e2\u20ac\u201c 411 004 Maharashtra, India",
+        "Pushpakamal Apartment, Flat \u00e2\u20ac\u201c 1, S. no. 245/ 104, Prabhat Road Lane no. 3, Shivaji Nagar, Deccan Gymkhana, Pune \u00e2\u20ac\u201c 411 004, Maharashtra, India",
+        "housing society, Panchvati, Pashan, Pune \u00e2\u20ac\u201c 411 008, Maharashtra, India",
+        "S. no. 245/ 104, Pushpakamal, Deccan Gymkhana Society, lane no. 3 Prabhat Road, opposite PYC basketball court, Erandawane, Deccan Gymkhana, Pune \u00e2\u20ac\u201c 411 004 Maharashtra, India",
+        "Pratik Bunglow, Senapati Bapat Road, behind Sahara Hotel, Shivajinagar, Model Colony, Pune \u00e2\u20ac\u201c 411 016, Maharashtra, India",
+        "A-259, JK Road, Minal Residency, Huzur, Govindpura, Bhopal \u00e2\u20ac\u201c 462 023, Madhya Pradesh, India",
+        "S. No. 127/1B/1, Plot A1 Opp Harshal Hall Kothrud Pune \u00e2\u20ac\u201c 411 038 Maharashtra, India",
+        "hno Campus, O-3 Level Next to Kanjurmarg Railway Station, Kanjurmarg (East) Mumbai \u00e2\u20ac\u201c 400042, Maharashtra, India",
+        "804, Wing A, Building No. 3 Inspire BKC G Block, Bandra Kurla Complex Bandra East, Mumbai \u00e2\u20ac\u201c 400 051 Maharashtra, India",
+        "362, Satguru House Next to Tanishq Showroom, CTS No. 30 Bund Garden Road, Pune \u00e2\u20ac\u201c 411 001 Maharashtra, India",
+        "602, Gopalkrupa Apartment, Bhonde colony, Prabhat Road, Erandawane, Pune \u00e2\u20ac\u201c 411 004, Maharashtra, India",
+        "Plot No. C4 A, \u00e2\u20ac\u02dc G \u00e2\u20ac\u2122 Block Bandra Kurla Complex, Bandra (E) Mumbai \u00e2\u20ac\u201c 400 051, Maharashtra, India"
+      ],
+      "false_negatives": [
+        "S No. 30 Bund Garden Road, Pune \u2013 411 001 Maharashtra, India",
+        "S. No. 127/1B/1, Plot A1 Opp Harshal Hall Kothrud Pune \u2013 411 038 Maharashtra, India",
+        "602, Gopalkrupa Apartment, Bhonde colony, Prabhat Road, Erandawane, Pune \u2013 411 004, Maharashtra, India",
+        "Plot No. C4 A, \u2018G\u2019 Block Bandra Kurla Complex, Bandra (E) Mumbai \u2013 400 051, Maharashtra, India",
+        "S. no. 245/ 104, Pushpakamal, Deccan Gymkhana Society, lane no. 3 Prabhat Road, opposite PYC basketball court, Erandawane, Deccan Gymkhana, Pune \u2013 411 004 Maharashtra, India",
+        "A29, Abhimanshree Society, Pashan Road, Pune \u2013 411 008, Maharashtra, India",
+        "Pratik Bunglow, Senapati Bapat Road, behind Sahara Hotel, Shivajinagar, Model Colony, Pune \u2013 411 016, Maharashtra, India",
+        "A-259, JK Road, Minal Residency, Huzur, Govindpura, Bhopal \u2013 462 023, Madhya Pradesh, India",
+        "Pushpakamal Apartment, Flat \u2013 1, S. no. 245/ 104, Prabhat Road Lane no. 3, Shivaji Nagar, Deccan Gymkhana, Pune \u2013 411 004, Maharashtra, India",
+        "12 Buena Monte, NCL co-operative housing society, Panchvati, Pashan, Pune \u2013 411 008, Maharashtra, India",
+        "401, 401(A), 401(B) & 402, 402(A), 402(B), 4 th Floor Signature Building, Bhandarkar road Shivaji Nagar, Pune \u2013 411 004 Maharashtra, India",
+        "hno Campus, O-3 Level Next to Kanjurmarg Railway Station, Kanjurmarg (East) Mumbai \u2013 400042, Maharashtra, India",
+        "S. no. 245/ 104, Pushpakamal, Deccan Gymkhana Society, lane no. 3 Prabhat Road, opposite PYC basketball court, Deccan Gymkhana, Pune \u2013 411 004 Maharashtra, India"
+      ]
+    }
+  }
+}

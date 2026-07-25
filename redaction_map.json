@@ -1,0 +1,817 @@
+[
+  {
+    "original": "cs.connect@kshinternational.com",
+    "replacement": "bakshianvi@example.com",
+    "type": "EMAIL"
+  },
+  {
+    "original": "ksh.ipo@nuvama.com",
+    "replacement": "udantdewan@example.com",
+    "type": "EMAIL"
+  },
+  {
+    "original": "ksh@icicisecurities.com",
+    "replacement": "chahalpahal@example.com",
+    "type": "EMAIL"
+  },
+  {
+    "original": "kshinternational.ipo@in.mpms.mufg.com",
+    "replacement": "balangirik@example.com",
+    "type": "EMAIL"
+  },
+  {
+    "original": "customerservice.mb@nuvama.com",
+    "replacement": "virajtiwari@example.com",
+    "type": "EMAIL"
+  },
+  {
+    "original": "customercare@icicisecurities.com",
+    "replacement": "issaconi@example.com",
+    "type": "EMAIL"
+  },
+  {
+    "original": "Sarthak.malvadkar@kshinterantional.com",
+    "replacement": "saumyamall@example.com",
+    "type": "EMAIL"
+  },
+  {
+    "original": "prakash.boricha@nuvama.com",
+    "replacement": "duttapahal@example.com",
+    "type": "EMAIL"
+  },
+  {
+    "original": "sheetal.parab@nuvama.com",
+    "replacement": "arunima23@example.com",
+    "type": "EMAIL"
+  },
+  {
+    "original": "ipo@trilegal.com",
+    "replacement": "harsh16@example.com",
+    "type": "EMAIL"
+  },
+  {
+    "original": "siddharth.jadhav@hdfcbank.com",
+    "replacement": "parmerhemangini@example.com",
+    "type": "EMAIL"
+  },
+  {
+    "original": "sachin.gawade@hdfcbank.com",
+    "replacement": "caleb78@example.com",
+    "type": "EMAIL"
+  },
+  {
+    "original": "eric.bacha@hdfcbank.com",
+    "replacement": "radhakrishnanfarhan@example.com",
+    "type": "EMAIL"
+  },
+  {
+    "original": "tushar.gavankar@hdfcbank.com",
+    "replacement": "janaki93@example.com",
+    "type": "EMAIL"
+  },
+  {
+    "original": "pravin.teli2@hdfcbank.com",
+    "replacement": "bathvedant@example.com",
+    "type": "EMAIL"
+  },
+  {
+    "original": "Ipocmg@icicibank.com",
+    "replacement": "fariq31@example.com",
+    "type": "EMAIL"
+  },
+  {
+    "original": "parag.pansare@kirtanepandit.com",
+    "replacement": "dmall@example.com",
+    "type": "EMAIL"
+  },
+  {
+    "original": "hingnetare@gmail.com",
+    "replacement": "nicholas55@example.com",
+    "type": "EMAIL"
+  },
+  {
+    "original": "hitesh.ramani@citi.com",
+    "replacement": "amarabora@example.com",
+    "type": "EMAIL"
+  },
+  {
+    "original": "pro@eximbankindia.in",
+    "replacement": "yashgade@example.com",
+    "type": "EMAIL"
+  },
+  {
+    "original": "sharmila.joshi@indusind.com",
+    "replacement": "rraghavan@example.com",
+    "type": "EMAIL"
+  },
+  {
+    "original": "cherag.gyara@icicibank.com",
+    "replacement": "ektabhalla@example.com",
+    "type": "EMAIL"
+  },
+  {
+    "original": "manisha.shukla@hdfcbank.com",
+    "replacement": "azadmutti@example.com",
+    "type": "EMAIL"
+  },
+  {
+    "original": "rm6.ifbpune@sbi.co.in",
+    "replacement": "eloyal@example.com",
+    "type": "EMAIL"
+  },
+  {
+    "original": "ashishmp@federalbank.co.in",
+    "replacement": "divyakala@example.com",
+    "type": "EMAIL"
+  },
+  {
+    "original": "anand.soni@bajajfinserv.in",
+    "replacement": "prandhawa@example.com",
+    "type": "EMAIL"
+  },
+  {
+    "original": "91 20 45053237",
+    "replacement": "+91 38849 91669",
+    "type": "PHONE"
+  },
+  {
+    "original": "+91 22 4009 4400",
+    "replacement": "+91 01845 32528",
+    "type": "PHONE"
+  },
+  {
+    "original": "+91 22 6807 7100",
+    "replacement": "+91 01543 89638",
+    "type": "PHONE"
+  },
+  {
+    "original": "+91 81081 14949",
+    "replacement": "+91 78713 51834",
+    "type": "PHONE"
+  },
+  {
+    "original": "91 20 4505 3237",
+    "replacement": "+91 99737 13338",
+    "type": "PHONE"
+  },
+  {
+    "original": "+91 22 40094400",
+    "replacement": "+91 47317 26064",
+    "type": "PHONE"
+  },
+  {
+    "original": "91 22 4009 4400",
+    "replacement": "+91 72343 12191",
+    "type": "PHONE"
+  },
+  {
+    "original": "+91 22 4079 1000",
+    "replacement": "+91 39909 75107",
+    "type": "PHONE"
+  },
+  {
+    "original": "+91 22 30752929",
+    "replacement": "+91 84251 11824",
+    "type": "PHONE"
+  },
+  {
+    "original": "+91 22 30752928",
+    "replacement": "+91 34874 01128",
+    "type": "PHONE"
+  },
+  {
+    "original": "+91 22 30752914",
+    "replacement": "+91 26204 60256",
+    "type": "PHONE"
+  },
+  {
+    "original": "022-68052182",
+    "replacement": "+91 60733 68501",
+    "type": "PHONE"
+  },
+  {
+    "original": "91 20 6729 5100",
+    "replacement": "+91 01965 35615",
+    "type": "PHONE"
+  },
+  {
+    "original": "+91 20 6606 4494",
+    "replacement": "+91 46564 36995",
+    "type": "PHONE"
+  },
+  {
+    "original": "+91 20 2640 3100",
+    "replacement": "+91 87214 17693",
+    "type": "PHONE"
+  },
+  {
+    "original": "+91-20-26234000",
+    "replacement": "+91 20163 79868",
+    "type": "PHONE"
+  },
+  {
+    "original": "91 8879770456",
+    "replacement": "+91 43487 62316",
+    "type": "PHONE"
+  },
+  {
+    "original": "+91 20 6769 4648",
+    "replacement": "+91 60366 73467",
+    "type": "PHONE"
+  },
+  {
+    "original": "+91 20 2561 8211",
+    "replacement": "+91 27298 37556",
+    "type": "PHONE"
+  },
+  {
+    "original": "91 91586 40360",
+    "replacement": "+91 70805 37452",
+    "type": "PHONE"
+  },
+  {
+    "original": "+91 20 7157 6403",
+    "replacement": "+91 90496 51850",
+    "type": "PHONE"
+  },
+  {
+    "original": "U28129PN1979PLC141032",
+    "replacement": "ZI671657XE262849",
+    "type": "ID"
+  },
+  {
+    "original": "U67190MH1999PTC118368",
+    "replacement": "NQ769453YV147379",
+    "type": "ID"
+  },
+  {
+    "original": "L65920MH1994PLC080618",
+    "replacement": "JA075273HM545494",
+    "type": "ID"
+  },
+  {
+    "original": "L65190GJ1994PLC021012",
+    "replacement": "OZ136783SP777014",
+    "type": "ID"
+  },
+  {
+    "original": "804, Wing A, Building No 3, Inspire BKC, G Block, Bandra Kurla Complex, Bandra East, Mumbai 400051, Maharashtra, India",
+    "replacement": "88, Sandal Path, Nagercoil 444313",
+    "type": "ADDRESS"
+  },
+  {
+    "original": "S. no. 245/ 104, Pushpakamal, Deccan Gymkhana Society, lane no. 3 Prabhat Road, opposite PYC basketball court, Deccan Gymkhana, Pune – 411 004 Maharashtra, India",
+    "replacement": "82/337, Vohra Road, Salem 435240",
+    "type": "ADDRESS"
+  },
+  {
+    "original": "housing society, Panchvati, Pashan, Pune – 411 008, Maharashtra, India",
+    "replacement": "H.No. 084, Swaminathan Street, Ahmedabad-777520",
+    "type": "ADDRESS"
+  },
+  {
+    "original": "Pushpakamal Apartment, Flat – 1, S. no. 245/ 104, Prabhat Road Lane no. 3, Shivaji Nagar, Deccan Gymkhana, Pune – 411 004, Maharashtra, India",
+    "replacement": "H.No. 167, Bera Zila, Jalgaon 131869",
+    "type": "ADDRESS"
+  },
+  {
+    "original": "S. no. 245/ 104, Pushpakamal, Deccan Gymkhana Society, lane no. 3 Prabhat Road, opposite PYC basketball court, Erandawane, Deccan Gymkhana, Pune – 411 004 Maharashtra, India",
+    "replacement": "74, Sanghvi, Jehanabad-913341",
+    "type": "ADDRESS"
+  },
+  {
+    "original": "Pratik Bunglow, Senapati Bapat Road, behind Sahara Hotel, Shivajinagar, Model Colony, Pune – 411 016, Maharashtra, India",
+    "replacement": "812, Rege Nagar, Hindupur-403447",
+    "type": "ADDRESS"
+  },
+  {
+    "original": "602, Gopalkrupa Apartment, Bhonde colony, Prabhat Road, Erandawane, Pune – 411 004, Maharashtra, India",
+    "replacement": "H.No. 93, Contractor Marg, Jalgaon 210249",
+    "type": "ADDRESS"
+  },
+  {
+    "original": "A-259, JK Road, Minal Residency, Huzur, Govindpura, Bhopal – 462 023, Madhya Pradesh, India",
+    "replacement": "H.No. 746, Tella Road, Bahraich 906594",
+    "type": "ADDRESS"
+  },
+  {
+    "original": "A29, Abhimanshree Society, Pashan Road, Pune – 411 008, Maharashtra, India",
+    "replacement": "990, Baria Road, Nandyal 429671",
+    "type": "ADDRESS"
+  },
+  {
+    "original": "804, Wing A, Building No. 3 Inspire BKC G Block, Bandra Kurla Complex Bandra East, Mumbai – 400 051 Maharashtra, India",
+    "replacement": "55, Dyal Zila, Bulandshahr-468071",
+    "type": "ADDRESS"
+  },
+  {
+    "original": "804, Wing A, Building No 3 Inspire BKC, G Block Bandra Kurla Complex, Bandra East Mumbai 400 051 Maharashtra, India",
+    "replacement": "H.No. 16, Agarwal Circle, Haridwar 385977",
+    "type": "ADDRESS"
+  },
+  {
+    "original": "hno Campus, O-3 Level Next to Kanjurmarg Railway Station, Kanjurmarg (East) Mumbai – 400042, Maharashtra, India",
+    "replacement": "H.No. 82, Sarma Road, Bhilai 932480",
+    "type": "ADDRESS"
+  },
+  {
+    "original": "S. No. 127/1B/1, Plot A1 Opp Harshal Hall Kothrud Pune – 411 038 Maharashtra, India",
+    "replacement": "171, Tara Street, Danapur-677378",
+    "type": "ADDRESS"
+  },
+  {
+    "original": "401, 401(A), 401(B) & 402, 402(A), 402(B), 4 th Floor Signature Building, Bhandarkar road Shivaji Nagar, Pune – 411 004 Maharashtra, India",
+    "replacement": "982, Majumdar Zila, Mau-044997",
+    "type": "ADDRESS"
+  },
+  {
+    "original": "362, Satguru House Next to Tanishq Showroom, CTS No. 30 Bund Garden Road, Pune – 411 001 Maharashtra, India",
+    "replacement": "75/58, Purohit Circle, Pondicherry-396360",
+    "type": "ADDRESS"
+  },
+  {
+    "original": "Plot No. C4 A, ‘ G ’ Block Bandra Kurla Complex, Bandra (E) Mumbai – 400 051, Maharashtra, India",
+    "replacement": "66/270, Thakkar Street, Salem 187026",
+    "type": "ADDRESS"
+  },
+  {
+    "original": "Sangeeta Ramprasad Rai",
+    "replacement": "Falan Singh",
+    "type": "PERSON"
+  },
+  {
+    "original": "Dinesh Hirachand Munot",
+    "replacement": "Hamsini Rao",
+    "type": "PERSON"
+  },
+  {
+    "original": "Jayaram N. Shetty",
+    "replacement": "Falguni Walla",
+    "type": "PERSON"
+  },
+  {
+    "original": "Sandesh Bhagwat",
+    "replacement": "Edhitha Sura",
+    "type": "PERSON"
+  },
+  {
+    "original": "SA Shetty",
+    "replacement": "Ekapad Keer",
+    "type": "PERSON"
+  },
+  {
+    "original": "Manisha Shukla",
+    "replacement": "Utkarsh Chana",
+    "type": "PERSON"
+  },
+  {
+    "original": "Pushpa Kushal Hegde",
+    "replacement": "Guneet Chaudhry",
+    "type": "PERSON"
+  },
+  {
+    "original": "Karunakar Hegde",
+    "replacement": "Ojas Mistry",
+    "type": "PERSON"
+  },
+  {
+    "original": "Ajay Shriram Patil",
+    "replacement": "Chakradhar Nair",
+    "type": "PERSON"
+  },
+  {
+    "original": "RAKHI GIRIJA SHETTY",
+    "replacement": "CHAAYA PARMER",
+    "type": "PERSON"
+  },
+  {
+    "original": "Pushpa Hegde",
+    "replacement": "Raagini Dhingra",
+    "type": "PERSON"
+  },
+  {
+    "original": "Sarthak Malvadkar",
+    "replacement": "Nisha Gole",
+    "type": "PERSON"
+  },
+  {
+    "original": "Rajesh Hegde",
+    "replacement": "Parth Brar",
+    "type": "PERSON"
+  },
+  {
+    "original": "Tushar Gavankar",
+    "replacement": "Wridesh Tank",
+    "type": "PERSON"
+  },
+  {
+    "original": "DM Shetty",
+    "replacement": "Vincent Shenoy",
+    "type": "PERSON"
+  },
+  {
+    "original": "Narayana B. Shetty",
+    "replacement": "Tripti Kumer",
+    "type": "PERSON"
+  },
+  {
+    "original": "Rohit Kushal Hegde",
+    "replacement": "Udyati Mani",
+    "type": "PERSON"
+  },
+  {
+    "original": "Amod Joshi",
+    "replacement": "Ethan Sathe",
+    "type": "PERSON"
+  },
+  {
+    "original": "KUSHAL HEGDE",
+    "replacement": "CHANDANI SAMRA",
+    "type": "PERSON"
+  },
+  {
+    "original": "Shanti Gopalkrishnan",
+    "replacement": "Tanmayi Mittal",
+    "type": "PERSON"
+  },
+  {
+    "original": "Hitesh Ramani",
+    "replacement": "Leena Subramanian",
+    "type": "PERSON"
+  },
+  {
+    "original": "Rakhi Girija Shetty",
+    "replacement": "Chaaya Parmer",
+    "type": "PERSON"
+  },
+  {
+    "original": "Cherag Gyara",
+    "replacement": "Chakrika Merchant",
+    "type": "PERSON"
+  },
+  {
+    "original": "Eric Bacha",
+    "replacement": "Meghana Maharaj",
+    "type": "PERSON"
+  },
+  {
+    "original": "Vijay Hegde",
+    "replacement": "Chandran Taneja",
+    "type": "PERSON"
+  },
+  {
+    "original": "Abhijit Diwan",
+    "replacement": "Victor Pandey",
+    "type": "PERSON"
+  },
+  {
+    "original": "Ganesh Prasad",
+    "replacement": "Ranveer Krishna",
+    "type": "PERSON"
+  },
+  {
+    "original": "Kushal Hegde",
+    "replacement": "Chandani Samra",
+    "type": "PERSON"
+  },
+  {
+    "original": "Narayna B. Shetty",
+    "replacement": "Ridhi Bandi",
+    "type": "PERSON"
+  },
+  {
+    "original": "Prakash Boricha",
+    "replacement": "Karan Chana",
+    "type": "PERSON"
+  },
+  {
+    "original": "ROHIT KUSHAL HEGDE",
+    "replacement": "UDYATI MANI",
+    "type": "PERSON"
+  },
+  {
+    "original": "PUSHPA KUSHAL HEGDE",
+    "replacement": "GUNEET CHAUDHRY",
+    "type": "PERSON"
+  },
+  {
+    "original": "Karunakar N. Bhandary",
+    "replacement": "Yachana Mahajan",
+    "type": "PERSON"
+  },
+  {
+    "original": "Pravin Teli",
+    "replacement": "Aarini Subramaniam",
+    "type": "PERSON"
+  },
+  {
+    "original": "Rohit Hegde",
+    "replacement": "Hamsini Contractor",
+    "type": "PERSON"
+  },
+  {
+    "original": "Nagayya Shetty",
+    "replacement": "Faqid Dhaliwal",
+    "type": "PERSON"
+  },
+  {
+    "original": "Kushal Subbayya Hegde",
+    "replacement": "Mekhala Pau",
+    "type": "PERSON"
+  },
+  {
+    "original": "Anand Soni",
+    "replacement": "Megha Atwal",
+    "type": "PERSON"
+  },
+  {
+    "original": "Ram Kumar Tiwari",
+    "replacement": "Jatin Sha",
+    "type": "PERSON"
+  },
+  {
+    "original": "RAJESH KUSHAL HEGDE",
+    "replacement": "ADWETA RAJ",
+    "type": "PERSON"
+  },
+  {
+    "original": "Rohit Kushal",
+    "replacement": "Hritik Kaur",
+    "type": "PERSON"
+  },
+  {
+    "original": "Indu Jacob",
+    "replacement": "Aryan Narang",
+    "type": "PERSON"
+  },
+  {
+    "original": "Siddharth Jadhav",
+    "replacement": "Dev Shetty",
+    "type": "PERSON"
+  },
+  {
+    "original": "Karunakar Bhandary",
+    "replacement": "Nilima Dada",
+    "type": "PERSON"
+  },
+  {
+    "original": "KUSHAL SUBBAYYA HEGDE",
+    "replacement": "MEKHALA PAU",
+    "type": "PERSON"
+  },
+  {
+    "original": "Sharmila Joshi",
+    "replacement": "Waida D’Alia",
+    "type": "PERSON"
+  },
+  {
+    "original": "Rajesh Kushal Hegde",
+    "replacement": "Adweta Raj",
+    "type": "PERSON"
+  },
+  {
+    "original": "Sachin Gawade",
+    "replacement": "Lipika Setty",
+    "type": "PERSON"
+  },
+  {
+    "original": "Waterloo Industrial Park III Private Limited",
+    "replacement": "Zachariah-Saini",
+    "type": "ORG"
+  },
+  {
+    "original": "Dhaulagiri Family Trust",
+    "replacement": "Dubey, Sachdeva and Chaudhary",
+    "type": "ORG"
+  },
+  {
+    "original": "Waterloo Industrial Park II Private Limited",
+    "replacement": "Reddy-Mammen",
+    "type": "ORG"
+  },
+  {
+    "original": "Kanchenjunga Family Trust",
+    "replacement": "Prabhakar and Sons",
+    "type": "ORG"
+  },
+  {
+    "original": "KSH Distriparks Private Limited",
+    "replacement": "Saxena-Keer",
+    "type": "ORG"
+  },
+  {
+    "original": "Waterloo Industrial Park VIII Private Limited",
+    "replacement": "Chaudhary-Pillai",
+    "type": "ORG"
+  },
+  {
+    "original": "Waterloo Industrial Park I Private Limited",
+    "replacement": "Parmer, Bhat and Rao",
+    "type": "ORG"
+  },
+  {
+    "original": "Makalu Family Trust",
+    "replacement": "Gupta-Das",
+    "type": "ORG"
+  },
+  {
+    "original": "Waterloo Motors Private Limited",
+    "replacement": "Chand-Kala",
+    "type": "ORG"
+  },
+  {
+    "original": "KSH Infra Park VI Private Limited",
+    "replacement": "Bail, Bedi and Nath",
+    "type": "ORG"
+  },
+  {
+    "original": "Annapurna Family Trust",
+    "replacement": "Dass PLC",
+    "type": "ORG"
+  },
+  {
+    "original": "Shubhkamal Leasing and Investment Private Limited",
+    "replacement": "Biswas PLC",
+    "type": "ORG"
+  },
+  {
+    "original": "Waterloo Industrial Park IX Private Limited",
+    "replacement": "Kalita and Sons",
+    "type": "ORG"
+  },
+  {
+    "original": "Bhandary Metal Extrusion Private Limited",
+    "replacement": "Divan-Agate",
+    "type": "ORG"
+  },
+  {
+    "original": "Kanj & Co. LLP",
+    "replacement": "Dhillon-De",
+    "type": "ORG"
+  },
+  {
+    "original": "Kushal Electricals",
+    "replacement": "Krishna, Ghosh and Choudhary",
+    "type": "ORG"
+  },
+  {
+    "original": "MUFG Intime India Private Limited",
+    "replacement": "Bal, Deep and Aurora",
+    "type": "ORG"
+  },
+  {
+    "original": "Kirtane & Pandit, LLP",
+    "replacement": "Khanna-Naik",
+    "type": "ORG"
+  },
+  {
+    "original": "Waterloo Industrial Park IX A Private Limited",
+    "replacement": "Ghosh LLC",
+    "type": "ORG"
+  },
+  {
+    "original": "Savli Copper Products Private Limited",
+    "replacement": "Date Ltd",
+    "type": "ORG"
+  },
+  {
+    "original": "Link Intime India Private Limited",
+    "replacement": "Vora-Comar",
+    "type": "ORG"
+  },
+  {
+    "original": "CARE Analytics and Advisory Private Limited",
+    "replacement": "Bhatt, Soni and Sen",
+    "type": "ORG"
+  },
+  {
+    "original": "Care Analytics and Advisory Private Limited",
+    "replacement": "Bhatt, Soni and Sen",
+    "type": "ORG"
+  },
+  {
+    "original": "Waterloo Industrial Park IV Private Limited",
+    "replacement": "Thakur-Kant",
+    "type": "ORG"
+  },
+  {
+    "original": "Waterloo Industrial Park IX B Private Limited",
+    "replacement": "Bassi, Verma and Mitra",
+    "type": "ORG"
+  },
+  {
+    "original": "KSH Infra Park 4 Private Limited",
+    "replacement": "Balasubramanian-Bhat",
+    "type": "ORG"
+  },
+  {
+    "original": "Waterloo Industrial Park VI Private Limited",
+    "replacement": "Ratti-Sandhu",
+    "type": "ORG"
+  },
+  {
+    "original": "Kanj and Co LLP",
+    "replacement": "Chokshi, Swaminathan and Sawhney",
+    "type": "ORG"
+  },
+  {
+    "original": "KSH Project Management Services Private Limited",
+    "replacement": "Buch LLC",
+    "type": "ORG"
+  },
+  {
+    "original": "Broad Family Trust",
+    "replacement": "Divan, Bhatti and Date",
+    "type": "ORG"
+  },
+  {
+    "original": "Kushal Motors and Electricals Private Limited",
+    "replacement": "Nair-Raj",
+    "type": "ORG"
+  },
+  {
+    "original": "KSH Infra Park 5 Private Limited",
+    "replacement": "Wali, Menon and Setty",
+    "type": "ORG"
+  },
+  {
+    "original": "KSH Integrated Logistics Private Limited",
+    "replacement": "Sani, Chaudhary and Contractor",
+    "type": "ORG"
+  },
+  {
+    "original": "KSH Infra Park IV Private Limited",
+    "replacement": "Kale, Sani and Seth",
+    "type": "ORG"
+  },
+  {
+    "original": "Karunakar Hegde HUF",
+    "replacement": "Sachdev LLC",
+    "type": "ORG"
+  },
+  {
+    "original": "Everest Family Trust",
+    "replacement": "Rastogi-Sagar",
+    "type": "ORG"
+  },
+  {
+    "original": "Nidec Industrial Automation India Private Limited",
+    "replacement": "Chandran, Munshi and Sane",
+    "type": "ORG"
+  },
+  {
+    "original": "Waterloo Industrial Park V Private Limited",
+    "replacement": "Kumer-Prasad",
+    "type": "ORG"
+  },
+  {
+    "original": "Kirtane & Pandit LLP",
+    "replacement": "Som Inc",
+    "type": "ORG"
+  },
+  {
+    "original": "KSH International Private Limited",
+    "replacement": "Chada Inc",
+    "type": "ORG"
+  },
+  {
+    "original": "00049801",
+    "replacement": "61528098",
+    "type": "DIN"
+  },
+  {
+    "original": "10938958",
+    "replacement": "85165604",
+    "type": "DIN"
+  },
+  {
+    "original": "03124510",
+    "replacement": "94519832",
+    "type": "DIN"
+  },
+  {
+    "original": "00134926",
+    "replacement": "73158514",
+    "type": "DIN"
+  },
+  {
+    "original": "05293084",
+    "replacement": "93689980",
+    "type": "DIN"
+  },
+  {
+    "original": "01217000",
+    "replacement": "94024455",
+    "type": "DIN"
+  },
+  {
+    "original": "00114193",
+    "replacement": "02296120",
+    "type": "DIN"
+  },
+  {
+    "original": "00135070",
+    "replacement": "18366752",
+    "type": "DIN"
+  }
+]
